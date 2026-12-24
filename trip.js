@@ -200,7 +200,7 @@ window.TRIP = {
         { label: "Round-trip flights, Chicago ↔ Québec City (1 stop)", lo: 450, hi: 450 }
       ] },
       { name: "Sleeping", items: [
-        { label: "Old Québec, 2 nights, half a room: boutique inn → Château Frontenac", lo: 250, hi: 650 },
+        { label: "Old Québec, 2 nights: boutique inn → Château Frontenac", lo: 250, hi: 650 },
         { label: "Charlevoix chalet, 3 nights, 1/12 of the house (taxes & cleaning in)", lo: 140, hi: 255 }
       ] },
       { name: "Getting around", items: [
@@ -292,7 +292,7 @@ window.TRIP = {
       { emoji: "🌙", who: "Night owls", items: ["Casino night at the Manoir Richelieu", "Old Québec lit up after dark", "Fireplace, board games, socks"] }
     ] },
     { type: "budget", kicker: "The budget, itemized", title: "What it *actually* costs",
-      sub: "Per person · two to a room · 6 days, 5 nights · USD",
+      sub: "Per person · 6 days, 5 nights · USD",
       note: "Same trip, two price points. Pick your lane: cozy inn or castle, big boat or Zodiac.",
       fine: "Estimates based on 2026 prices. 2027 fares post about 11 months out." },
     { type: "close", img: ["view_color", "hero_castle"], kicker: "Fall 2027", dates: "Wed, Sept 29 – Mon, Oct 4 · Charlevoix & Québec City", cta: "The algorithm has spoken. Who’s in?" },
